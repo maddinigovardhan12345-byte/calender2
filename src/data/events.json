@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "Team Meeting",
+    "date": "2025-11-08",
+    "time": "10:00 AM",
+    "duration": "1h"
+  },
+  {
+    "id": 2,
+    "title": "Project Review",
+    "date": "2025-11-08",
+    "time": "11:00 AM",
+    "duration": "30m"
+  },
+  {
+    "id": 3,
+    "title": "Doctor Appointment",
+    "date": "2025-11-10",
+    "time": "04:00 PM",
+    "duration": "45m"
+  },
+  {
+    "id": 4,
+    "title": "Client Demo Presentation",
+    "date": "2025-11-11",
+    "time": "02:00 PM",
+    "duration": "1h 30m"
+  },
+  {
+    "id": 5,
+    "title": "UI/UX Design Workshop",
+    "date": "2025-11-12",
+    "time": "10:00 AM",
+    "duration": "2h"
+  },
+  {
+    "id": 6,
+    "title": "Code Deployment",
+    "date": "2025-11-12",
+    "time": "03:00 PM",
+    "duration": "1h"
+  },
+  {
+    "id": 7,
+    "title": "Backend Integration Review",
+    "date": "2025-11-13",
+    "time": "09:30 AM",
+    "duration": "1h"
+  },
+  {
+    "id": 8,
+    "title": "Marketing Team Sync",
+    "date": "2025-11-14",
+    "time": "11:00 AM",
+    "duration": "45m"
+  },
+  {
+    "id": 9,
+    "title": "Frontend Debugging Session",
+    "date": "2025-11-14",
+    "time": "03:00 PM",
+    "duration": "1h"
+  },
+  {
+    "id": 10,
+    "title": "Team Lunch",
+    "date": "2025-11-15",
+    "time": "01:00 PM",
+    "duration": "1h 30m"
+  },
+  {
+    "id": 11,
+    "title": "Project Deadline",
+    "date": "2025-11-18",
+    "time": "05:00 PM",
+    "duration": "-"
+  },
+  {
+    "id": 12,
+    "title": "HR Orientation for New Hires",
+    "date": "2025-11-20",
+    "time": "09:00 AM",
+    "duration": "2h"
+  },
+  {
+    "id": 13,
+    "title": "Team Retrospective Meeting",
+    "date": "2025-11-21",
+    "time": "03:30 PM",
+    "duration": "1h"
+  },
+  {
+    "id": 14,
+    "title": "Birthday Celebration - Gowthami",
+    "date": "2025-11-22",
+    "time": "05:00 PM",
+    "duration": "2h"
+  },
+  {
+    "id": 15,
+    "title": "Weekend Trip - Hyderabad",
+    "date": "2025-11-23",
+    "time": "08:00 AM",
+    "duration": "All Day"
+  },
+  {
+    "id": 16,
+    "title": "Tech Conference",
+    "date": "2025-11-25",
+    "time": "09:00 AM",
+    "duration": "6h"
+  },
+  {
+    "id": 17,
+    "title": "Office Holiday - Diwali",
+    "date": "2025-11-26",
+    "time": "All Day",
+    "duration": "-"
+  },
+  {
+    "id": 18,
+    "title": "Training: Cloud Deployment Basics",
+    "date": "2025-11-27",
+    "time": "10:00 AM",
+    "duration": "3h"
+  },
+  {
+    "id": 19,
+    "title": "Sprint Planning",
+    "date": "2025-11-28",
+    "time": "11:30 AM",
+    "duration": "1h"
+  },
+  {
+    "id": 20,
+    "title": "Team Outing",
+    "date": "2025-11-30",
+    "time": "09:00 AM",
+    "duration": "All Day"
+  }
+]
